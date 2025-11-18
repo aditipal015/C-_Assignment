@@ -51,12 +51,12 @@ namespace Assignment_2
             UserProfile user1 = new UserProfile();
             user1.Username = "Aditi";
             user1.Password = "secure123";
-            user1.Email = "utkarsh@example.com";
+            user1.Email = "aditi@example.com";
 
             UserProfile user2 = new UserProfile();
             user2.Username = "Pal";
             user2.Password = "pass";
-            user2.Email = "raexample.com";
+            user2.Email = "adexample.com";
 
             user1.Display();
             user2.Display();
